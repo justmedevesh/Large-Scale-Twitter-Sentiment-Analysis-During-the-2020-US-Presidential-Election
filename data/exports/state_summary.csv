@@ -1,0 +1,574 @@
+state,count
+,198836
+California,9703
+New York,7418
+England,6893
+Texas,5120
+Florida,4984
+District of Columbia,2848
+Ile-de-France,2753
+Pennsylvania,2089
+Illinois,2074
+Ontario,1933
+New Jersey,1522
+Massachusetts,1446
+Ohio,1407
+Berlin,1228
+Delhi,1133
+Colorado,1115
+North Carolina,1093
+Georgia,1063
+Arizona,1058
+Michigan,989
+Maharashtra,912
+Oregon,866
+Nevada,857
+Virginia,822
+Washington,817
+Istanbul,812
+New South Wales,767
+British Columbia,725
+North Rhine-Westphalia,715
+Maryland,715
+Scotland,704
+Tennessee,703
+Missouri,701
+Minnesota,613
+Tamil Nadu,592
+Victoria,557
+North Holland,553
+Wisconsin,551
+Limburg,540
+Quebec,532
+Leinster,517
+Lombardy,515
+São Paulo,503
+Indiana,489
+Kentucky,474
+Community of Madrid,470
+Bavaria,458
+Hesse,423
+Sindh,404
+South Carolina,397
+Karnataka,370
+Louisiana,355
+Dhaka Division,342
+Connecticut,324
+Lagos,320
+Punjab,317
+Lazio,316
+Uttar Pradesh,313
+Wales,312
+Kansas,309
+Oklahoma,306
+Provence-Alpes-Côte d'Azur,306
+Hong Kong,294
+Baden-Württemberg,293
+Alabama,290
+Utah,287
+Brussels-Capital,287
+Queensland,279
+Dubai,268
+Alberta,267
+Catalonia,267
+Lower Saxony,256
+Gujarat,244
+Hawaii,239
+Alexandria Governorate,229
+Ankara,228
+Iowa,227
+Santiago Metropolitan Region,224
+Capital District,222
+Northern Ireland,216
+Tuscany,207
+Telangana,203
+Attica,195
+Gauteng,194
+Rio de Janeiro,193
+Vermont,189
+New Mexico,184
+Lima,183
+Arkansas,180
+Nairobi,179
+Sicily,173
+Idaho,172
+Beirut Governorate,164
+West Bengal,162
+Puerto Rico,161
+Auvergne-Rhône-Alpes,159
+Campania,153
+Nebraska,142
+Occitania,141
+North Dakota,141
+Veneto,139
+Zurich,135
+Brittany,134
+Jalisco,128
+Saxony,127
+Rajasthan,126
+Alaska,123
+Grand Est,121
+South Australia,121
+Hauts-de-France,121
+Tehran Province,120
+West Virginia,110
+South Holland,108
+Kerala,107
+Delaware,103
+New Hampshire,102
+Emilia-Romagna,99
+Western Australia,99
+Utrecht,99
+Maine,98
+Mississippi,97
+Rhode Island,93
+Montana,92
+Nova Scotia,91
+Andalusia,88
+Bangkok,87
+Izmir,87
+Piemont,86
+Riyadh Region,85
+North Brabant,82
+Área Metropolitana de Lisboa,82
+Wyoming,81
+New Aquitaine,79
+Rhineland-Palatinate,77
+Puebla,75
+Free Hanseatic City of Bremen,72
+Jammu and Kashmir,70
+Flanders,70
+Francisco Morazán,70
+Manitoba,69
+Capital Region of Denmark,69
+Pichincha,69
+Groningen,69
+Beijing,65
+Greater Accra Region,65
+Madhya Pradesh,64
+Moscow,62
+Western Cape,62
+Apulia,60
+Buenos Aires,60
+Gelderland,60
+Hamburg,59
+Guayas,59
+Overijssel,58
+Geneva,58
+Normandy,57
+Santa Fe,56
+Veracruz,55
+Antalya,55
+Sonora,55
+Federal Capital Territory,54
+Central Serbia,54
+Calabria,52
+Haryana,52
+Central Region,51
+Oromia Region,51
+Pays de la Loire,50
+Distrito Nacional,50
+Bursa,50
+Assam,50
+Cartago Province,50
+Valparaiso Region,49
+Auckland,46
+Nuevo León,46
+Brandenburg,45
+Valle del Cauca,45
+Bihar,44
+Munster,43
+Connacht,43
+Coahuila,43
+"Peloponnese, Western Greece and the Ionian",42
+Zulia,42
+Valencian Community,41
+Erbil Governorate,39
+Liguria,38
+Federation of Bosnia and Herzegovina,38
+Córdoba,38
+Basel-City,37
+Prague,36
+Andhra Pradesh,36
+Pernambuco,36
+Atlántico,35
+Santander,34
+Saskatchewan,34
+Jharkhand,34
+Santa Rosa,33
+Departamento de San Salvador,33
+Baja California,33
+Thuringia,32
+Khyber Pakhtunkhwa,32
+Canakkale,32
+Vilnius County,32
+Varna,32
+Morelos,31
+Occidental Mindoro,31
+Saint Petersburg,31
+Vaud,30
+South Dakota,30
+Montevideo,30
+Saxony-Anhalt,29
+Paraná,29
+Masovian Voivodeship,29
+Oaxaca,28
+Autonomous Community of the Basque Country,28
+Friesland,28
+Southwest,28
+Carinthia,27
+Ceará,27
+Bern,26
+Jerusalem District,26
+Abu Dhabi Emirate,26
+Provincia San José,26
+Yunnan,26
+Sinaloa,25
+South Sinai,25
+Friuli Venezia Giulia,25
+Macedonia and Thrace,25
+Chhattisgarh,24
+Castile-La Mancha,24
+KwaZulu-Natal,24
+Odisha,23
+Rangpur Division,23
+Western Province,22
+Bahia,22
+Amazonas,22
+Cyprus,22
+La Paz,22
+North,22
+Addis Ababa,21
+Schleswig-Holstein,21
+Ticino,21
+Flevoland,20
+Chattogram Division,20
+Eastern Cape,20
+Muscat,20
+Tamaulipas,20
+Mayabeque,20
+Cusco,19
+Styria,19
+Tabasco,19
+Eastern Region,19
+Mersin,19
+Hubei,18
+West Java,18
+Île-de-France,18
+Rio Grande do Sul,18
+Aragon,18
+Sofia,18
+Tobago,17
+Sardinia,17
+Rivers,17
+Mendoza,17
+Rawalpindi Cantt,17
+Minas Gerais,17
+Tasmania,17
+Mecklenburg-Vorpommern,17
+Federal Dependencies,17
+Wallonia,16
+Chiapas,16
+Makkah Region,16
+Tel Aviv District,16
+Judea and Samaria,16
+Abruzzo,15
+Bali,15
+Umbria,15
+Kurdistan Province,15
+Carabobo,14
+Zeeland,14
+Goa,14
+National Capital District,14
+New Brunswick,14
+State of Mexico,14
+Salzburg,13
+Santa Catarina,13
+Newfoundland and Labrador,13
+Réunion,13
+Campeche,13
+Upper Austria,13
+Miranda,13
+Trentino-Alto Adige/Südtirol,13
+Departamento de Managua,13
+Northwest,12
+Michoacán,12
+Canterbury,12
+Cortés,12
+Saarland,12
+Uttarakhand,12
+Sergipe,12
+Antioquia,11
+Bourgogne-Franche-Comté,11
+Kigali City,11
+Tyrol,11
+Central Albania,11
+Misiones,11
+Centre-Loire Valley,11
+Táchira,11
+Wellington,10
+Central Luzon,10
+Aceh,10
+Lusaka Province,10
+Corrientes,10
+Aguascalientes,10
+Salta,10
+Uusimaa,10
+Marche,10
+Castile and León,10
+QUEENSLAND,10
+Extremadura,10
+Asturias,9
+Tel Aviv,9
+Konya,9
+Kabul Province,9
+Lesser Poland Voivodeship,9
+Kanagawa Prefecture,9
+Tarapacá Region,9
+Kaduna,9
+Phuket Province,9
+Guantánamo,8
+Fukuoka Prefecture,8
+Lower Normandy,8
+Guerrero,8
+Jhelum District,8
+Ashanti Region,8
+Mombasa,8
+Free State,8
+West Pomeranian Voivodeship,8
+Nineveh Governorate,8
+Mérida,8
+San Luis,7
+Bong County,7
+Mato Grosso,7
+Couva-Tabaquite-Talparo,7
+Guangdong Province,7
+Tolima,7
+Komi Republic,7
+San Juan,7
+East Azerbaijan Province,7
+Manabí,7
+Balearic Islands,7
+Norte de Santander,7
+Rajshahi Division,7
+San Luis Potosi,7
+Malanje,6
+Kadiogo,6
+Durango,6
+Alagoas,6
+Tonkolili District,6
+Khartoum State,6
+Prince Edward Island,6
+Abidjan,6
+Harare Province,6
+Capital Region,6
+Brussels Capital,6
+Baja California Sur,6
+Samaná,6
+Limousin,6
+Azuay,6
+Guanajuato,6
+Grand Bassa County,6
+Region of Crete,5
+Sivas,5
+Amman,5
+Baghdad Governorate,5
+Ostān-e Tehrān,5
+Macau,5
+Santa Cruz,5
+Galicia,5
+Region of Magallanes and Chilean Antarctica,5
+Pampanga,5
+Ceuta,5
+Río Negro Province,5
+Kayseri,5
+Central Denmark Region,5
+East Java,5
+North Sulawesi,5
+Osaka Prefecture,5
+Quintana Roo,5
+Centro,5
+Region of Bratislava,5
+Balochistan,5
+Nayarit,5
+Sucre,5
+Sevastopol,4
+Mymensingh Division,4
+Cebu,4
+Paramaribo,4
+Tunis,4
+Piedmont,4
+Moravia-Silesia,4
+Piura,4
+Himachal Pradesh,4
+Quindío,4
+Drenthe,4
+Sharjah Emirate,4
+Pomeranian Voivodeship,4
+K'alak'i T'bilisi,4
+Nalut,4
+Khulna Division,4
+Central Macedonia,4
+Limpopo,3
+Sverdlovsk Oblast,3
+Jujuy,3
+Fukushima Prefecture,3
+Magdalena,3
+Al Asimah,3
+Tōkyō,3
+Vidzeme,3
+Waikato,3
+Oita Prefecture,3
+Guadeloupe,3
+Coquimbo Region,3
+Canary Islands,3
+Muğla,3
+Guatemala,3
+Guam,3
+Zemgale,3
+Provincia Guanacaste,3
+Lubusz Voivodeship,3
+Pando,3
+Espírito Santo,3
+Mpumalanga,3
+Bolivar State,3
+Northern,3
+Chongqing,3
+Colima,3
+Panamá Oeste,3
+Kaunas County,3
+Zacatecas,3
+Midlands,3
+Corsica,3
+Cantabria,3
+French Guiana,3
+Navarre,3
+Montserrado County,2
+Kırklareli,2
+SOUTH AUSTRALIA,2
+Schwyz,2
+Arusha,2
+Martinique,2
+Atacama Region,2
+Fujian,2
+Aragua,2
+Dnipropetrovsk Oblast,2
+South,2
+Muzaffarabad Districts,2
+Cochabamba,2
+Ogun,2
+Eastern Province,2
+Łódź Voivodeship,2
+Laguna,2
+El Oro,2
+Aydın,2
+Gaziantep,2
+Alajuela Province,2
+Tlaxcala,2
+Maluku,2
+Banten,2
+Special Region of Yogyakarta,2
+Phnom Penh,2
+Yangon,2
+Rif Dimashq Governorate,2
+Delta,2
+Barishal Division,2
+Murcia,2
+Region Zealand,2
+Nunavut,2
+Villa Clara,2
+Biobío Region,2
+Southeast,2
+Jammu and Kashmīr,2
+Razavi Khorasan,2
+Western Visayas,2
+Riau Islands,2
+Zuid-Holland,2
+Querétaro,2
+Falcón,2
+Rivne Oblast,2
+Moscow Oblast,2
+Central Equatoria,2
+Jeollanam-do,2
+Selangor,2
+Sichuan,2
+Region of Southern Denmark,2
+Misamis Oriental,1
+Madrid,1
+Northern Mariana Islands,1
+Distrito de Faro,1
+Luzern,1
+Taxila Tehsil,1
+North District,1
+Isfahan Province,1
+East Azerbaijan,1
+Mardin,1
+North Sumatra,1
+Chon Buri Province,1
+Analamanga,1
+Anzoategui State,1
+Okayama Prefecture,1
+Guangxi,1
+Azad Kashmir,1
+Caquetá,1
+Boyacá,1
+Micronesia,1
+Zanjan Province,1
+Limón Province,1
+Damascus Governorate,1
+Ondo,1
+Shanxi,1
+Tianjin,1
+Enugu,1
+Karnātaka,1
+Novosibirsk Oblast,1
+Departamento de Cabañas,1
+Yamaguchi Prefecture,1
+Sofia-City,1
+l’Équateur,1
+Fars Province,1
+Houaphanh,1
+Nagano Prefecture,1
+Saint Kitts,1
+Duarte,1
+Arunachal Pradesh,1
+Al Madinah Region,1
+Ternopil Oblast,1
+Bayburt,1
+Bay of Plenty,1
+Arica and Parinacota Region,1
+Departamento de Santa Ana,1
+Aegean,1
+Tianjin Shi,1
+Toyama Prefecture,1
+East New Britain,1
+Edo,1
+Kwale,1
+Veracruz-Llave,1
+Bihār,1
+Region of Murcia,1
+Matanzas,1
+Greater Poland Voivodeship,1
+Mahārāshtra,1
+Muḩāfaz̧at al Qāhirah,1
+Kerman Province,1
+Daman and Diu,1
+Ayacucho,1
+Nagaland,1
+North Kalimantan,1
+Los Ríos Region,1
+Camagüey,1
+Alsace,1
+Northwest Territories,1
+Potosí,1
+Zanzibar North,1
+Aklan,1
+Cesar,1
+Ajman Emirate,1
+Zug,1
+Seoul,1
+Arequipa,1
+Skopje Region,1
+St.-Petersburg,1
+Rhône-Alpes,1
+Hyogo Prefecture,1

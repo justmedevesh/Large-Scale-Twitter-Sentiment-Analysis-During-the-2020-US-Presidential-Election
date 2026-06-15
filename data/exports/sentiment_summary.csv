@@ -1,0 +1,7 @@
+candidate,sentiment,count
+Biden,Positive,40419
+Biden,Negative,16646
+Biden,Neutral,74966
+Trump,Negative,27890
+Trump,Neutral,90309
+Trump,Positive,47039

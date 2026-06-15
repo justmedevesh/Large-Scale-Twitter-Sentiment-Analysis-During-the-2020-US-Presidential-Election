@@ -1,0 +1,5 @@
+Model,Accuracy
+Logistic Regression,69.37
+Decision Tree,62.52
+Naive Bayes,60.64
+Random Forest,59.0
